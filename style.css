@@ -166,6 +166,23 @@ body{font-family:'Plus Jakarta Sans',-apple-system,BlinkMacSystemFont,sans-serif
 .footer-right a{color:var(--muted);text-decoration:none;font-size:13px;transition:color .2s}
 .footer-right a:hover{color:var(--text)}
 
+/* TEST COVERAGE */
+.test-coverage{padding:80px 0}
+.test-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-bottom:48px}
+.test-stat-card{background:var(--bg2);border:1px solid var(--border);border-radius:var(--r);padding:28px 20px;text-align:center;transition:all .3s}
+.test-stat-card:hover{border-color:var(--green);transform:translateY(-2px)}
+.test-stat-number{font-size:42px;font-weight:800;background:linear-gradient(135deg,var(--green),var(--cyan));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;line-height:1}
+.test-stat-label{font-size:13px;color:var(--dim);margin-top:8px;font-weight:600;text-transform:uppercase;letter-spacing:.5px}
+.test-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.test-card{background:var(--bg2);border:1px solid var(--border);border-radius:var(--r);padding:24px;transition:border-color .3s}
+.test-card:hover{border-color:rgba(52,211,153,.3)}
+.test-card-header{display:flex;align-items:center;gap:10px;margin-bottom:16px}
+.test-icon{font-size:20px}
+.test-card-header h4{font-size:15px;font-weight:700}
+.test-list{list-style:none;display:flex;flex-direction:column;gap:10px}
+.test-list li{font-size:13px;color:var(--dim);display:flex;align-items:flex-start;gap:8px;line-height:1.5}
+.test-pass{color:var(--green);font-weight:700;flex-shrink:0}
+
 /* RESPONSIVE */
 @media(max-width:900px){
     .features-grid{grid-template-columns:repeat(2,1fr)}
@@ -174,6 +191,7 @@ body{font-family:'Plus Jakarta Sans',-apple-system,BlinkMacSystemFont,sans-serif
     .download-meta{justify-content:center}
     .step-connector{display:none}
     .steps-grid{gap:16px}
+    .test-stats{grid-template-columns:repeat(2,1fr)}
 }
 @media(max-width:768px){
     .hero h1{font-size:38px;letter-spacing:-1px}
@@ -188,6 +206,8 @@ body{font-family:'Plus Jakarta Sans',-apple-system,BlinkMacSystemFont,sans-serif
 }
 @media(max-width:480px){
     .features-grid{grid-template-columns:1fr}
+    .test-grid{grid-template-columns:1fr}
+    .test-stats{grid-template-columns:repeat(2,1fr);gap:12px}
     .hero-buttons{flex-direction:column;align-items:center}
     .download-logo{width:140px;height:140px;border-radius:28px}
 }

@@ -19,7 +19,7 @@
             </a>
             <div class="nav-links">
                 <a href="#ozellikler">Özellikler</a>
-                <a href="#nasil-calisir">Nasıl Çalışır</a>
+                <a href="#test-kapsami">Testler</a>
                 <a href="#guncelleme">Güncellemeler</a>
                 <a href="#sss">SSS</a>
                 <a href="#iletisim">İletişim</a>
@@ -36,7 +36,7 @@
         <div class="container hero-content">
             <div class="hero-badge">
                 <span class="badge-dot"></span>
-                v3.2 Yayınlandı — 3D Molekül Geometrisi Tamamen Yenilendi!
+                v3.4 Yayınlandı — Element Patlaması: Süper Bileşikler!
             </div>
             <h1>Kimya öğrenmek<br>artık <span class="gradient-text">çok daha kolay.</span></h1>
             <p class="hero-desc">AAS'den FTIR'a, reaksiyon hızından faz diyagramına kadar tüm laboratuvar araçlarını cebinde taşı. Artık 12+ interaktif simülasyon!</p>
@@ -228,6 +228,45 @@
                     <div class="timeline-dot dot-green"></div>
                     <div class="timeline-content">
                         <div class="timeline-header">
+                            <span class="timeline-version">v3.4</span>
+                            <span class="timeline-date">3 Aralık 2026</span>
+                        </div>
+                        <h3>Element Patlaması: Süper Bileşikler</h3>
+                        <p>Element Patlaması baştan sona yenilendi. Artık eşleştirdiğin elementlerle HCl, H₂O, CO₂ ve daha fazlasını oluşturup ekranı sarsan süper bileşik patlamaları tetikleyebilirsin.</p>
+                        <div class="update-changes">
+                            <span class="change-tag tag-add">+ Süper bileşik hedefleri: HCl, H₂O, CO₂, NaCl, NH₃, FeCl₃, H₂SO₄</span>
+                            <span class="change-tag tag-add">+ Alan, çizgi ve elmas desenli bileşik patlamaları</span>
+                            <span class="change-tag tag-add">+ Puanla açılan yeni elementler: Fe ve S</span>
+                            <span class="change-tag tag-add">+ 6'dan 8'e genişleyen element tahtası</span>
+                            <span class="change-tag tag-add">+ Yeni patlama sesleri, parçacıklar ve ekran sarsıntısı</span>
+                            <span class="change-tag tag-add">+ Rütbe, seri ve rekor takibi</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot dot-green"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <span class="timeline-version">v3.3</span>
+                            <span class="timeline-date">7 Eylül 2026</span>
+                        </div>
+                        <h3>196 Test ile Kalite Güvencesi</h3>
+                        <p>Uygulamanın tüm motorları kapsamlı test paketiyle doğrulandı. 13 test dosyasında 196 test, 0 hata.</p>
+                        <div class="update-changes">
+                            <span class="change-tag tag-add">+ 196 birim testi (JUnit 4)</span>
+                            <span class="change-tag tag-add">+ Optik, AAS, FTIR, Pil, Titrasyon motor testleri</span>
+                            <span class="change-tag tag-add">+ 118 element veritabanı doğrulaması</span>
+                            <span class="change-tag tag-add">+ Quiz veri bütünlüğü (219 soru)</span>
+                            <span class="change-tag tag-fix">⚡ ReactionBalancer kritik hatası düzeltildi</span>
+                            <span class="change-tag tag-fix">⚡ Boş parantez formül hatası düzeltildi</span>
+                            <span class="change-tag tag-fix">⚡ Polimer mol kütleri tamamlandı</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot dot-green"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
                             <span class="timeline-version">v3.2</span>
                             <span class="timeline-date">6 Eylül 2026</span>
                         </div>
@@ -370,6 +409,88 @@
         </div>
     </section>
 
+    <section id="test-kapsami" class="test-coverage">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Kalite Güvencesi</span>
+                <h2>196 test, <span class="gradient-text">0 hata</span></h2>
+                <p>Her motor, her formül, her hesaplama otomatik testlerle doğrulanıyor.</p>
+            </div>
+            <div class="test-stats">
+                <div class="test-stat-card">
+                    <div class="test-stat-number">196</div>
+                    <div class="test-stat-label">Test</div>
+                </div>
+                <div class="test-stat-card">
+                    <div class="test-stat-number">0</div>
+                    <div class="test-stat-label">Hata</div>
+                </div>
+                <div class="test-stat-card">
+                    <div class="test-stat-number">13</div>
+                    <div class="test-stat-label">Test Dosyası</div>
+                </div>
+                <div class="test-stat-card">
+                    <div class="test-stat-number">45</div>
+                    <div class="test-stat-label">Araç</div>
+                </div>
+            </div>
+            <div class="test-grid">
+                <div class="test-card">
+                    <div class="test-card-header">
+                        <span class="test-icon">⚗️</span>
+                        <h4>Hesaplama Motorları</h4>
+                    </div>
+                    <ul class="test-list">
+                        <li><span class="test-pass">✓</span> Formül ayrıştırıcı (parantez, iç içe, saldırılara karşı)</li>
+                        <li><span class="test-pass">✓</span> Molekül kütlesi hesaplama (H₂O, NaCl, Ca(OH)₂)</li>
+                        <li><span class="test-pass">✓</span> pH / pOH / H⁺ / OH⁻ tersinir hesaplama</li>
+                        <li><span class="test-pass">✓</span> İdeal gaz yasası (PV=nRT, 4 formül)</li>
+                        <li><span class="test-pass">✓</span> Molarite / seyreltme hesaplama</li>
+                    </ul>
+                </div>
+                <div class="test-card">
+                    <div class="test-card-header">
+                        <span class="test-icon">🔬</span>
+                        <h4>Analiz Araçları</h4>
+                    </div>
+                    <ul class="test-list">
+                        <li><span class="test-pass">✓</span> Titrasyon (kuvvetli/zayıf asit-baz, monotonluk)</li>
+                        <li><span class="test-pass">✓</span> AAS hattı (gaz → alev → lamba → blank → standart)</li>
+                        <li><span class="test-pass">✓</span> Kalibrasyon doğrusallığı (Beer-Lambert, R²)</li>
+                        <li><span class="test-pass">✓</span> FTIR veri bütünlüğü (82 bileşik, 25 fonksiyonel grup)</li>
+                        <li><span class="test-pass">✓</span> Pil / Nernst motoru (Daniell E°, derisim, TIR)</li>
+                    </ul>
+                </div>
+                <div class="test-card">
+                    <div class="test-card-header">
+                        <span class="test-icon">🧬</span>
+                        <h4>Veri Bütünlüğü</h4>
+                    </div>
+                    <ul class="test-list">
+                        <li><span class="test-pass">✓</span> 118 element veritabanı (sembol, ad, kütle, tür)</li>
+                        <li><span class="test-pass">✓</span> Periyodik trend tutarlılığı (iyonlaşma, elektronegatiflik)</li>
+                        <li><span class="test-pass">✓</span> 219 quiz sorusu (5 seçenek, benzersiz, doğru indeks)</li>
+                        <li><span class="test-pass">✓</span> 7 izomer türü veri doğruluğu</li>
+                        <li><span class="test-pass">✓</span> Reaksiyon denkleştirme (atom korunumu)</li>
+                    </ul>
+                </div>
+                <div class="test-card">
+                    <div class="test-card-header">
+                        <span class="test-icon">🔭</span>
+                        <h4>Fizik Motorları</h4>
+                    </div>
+                    <ul class="test-list">
+                        <li><span class="test-pass">✓</span> Optik: yansıma, Snell kırılması, TIR</li>
+                        <li><span class="test-pass">✓</span> Optik: ışın-parça kesişimi, spektrum dispersiyonu</li>
+                        <li><span class="test-pass">✓</span> VSEPR / Lewis veri yapısı (30 molekül, 20 geometri)</li>
+                        <li><span class="test-pass">✓</span> Element bulma (sembol, ad, atom no ile arama)</li>
+                        <li><span class="test-pass">✓</span> Kimyasal denge / Gauss-Jordan çözücü</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
     <section id="indir" class="download">
         <div class="container">
             <div class="download-box">
@@ -379,7 +500,7 @@
                     <div class="download-meta">
                         <div class="meta-item">
                             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
-                            v3.2 — ~16 MB
+                            v3.4 — ~10 MB
                         </div>
                         <div class="meta-item">
                             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
